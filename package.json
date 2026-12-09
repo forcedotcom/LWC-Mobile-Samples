@@ -19,7 +19,7 @@
     },
     "devDependencies": {
         "husky": "^8.0.3",
-        "lerna": "^8.0.0"
+        "lerna": "^9.0.7"
     },
     "engines": {
         "node": ">=22"
@@ -31,5 +31,35 @@
         "projects/*",
         "projects/LocalPreview/HelloWorld"
     ],
-    "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+    "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
+    "resolutions": {
+        "**/tar": "^8.1.6",
+        "**/@babel/core": "7.29.17",
+        "**/@lwc/style-compiler/postcss": "8.5.34",
+        "**/@lwc/style-compiler/postcss-selector-parser": "6.1.6",
+        "**/@typescript-eslint/typescript-estree/minimatch": "11.0.12",
+        "**/nx/minimatch": "11.0.12",
+        "**/@nx/devkit/minimatch": "11.0.12",
+        "**/@npmcli/package-json/glob": "14.0.9",
+        "**/cacache/glob": "14.0.9",
+        "**/@npmcli/map-workspaces/glob": "14.0.9",
+        "**/lerna/glob": "14.0.9",
+        "**/lerna/js-yaml": "4.3.3",
+        "**/@npmcli/arborist/minimatch": "11.0.12",
+        "**/ignore-walk/minimatch": "11.0.12",
+        "**/@npmcli/map-workspaces/minimatch": "11.0.12",
+        "**/@tufjs/models/minimatch": "11.0.12",
+        "**/@lwc/eslint-plugin-lwc/minimatch": "11.0.12",
+        "**/prettier": "3.6.2",
+        "**/nx/axios": "1.22.0",
+        "**/nx/brace-expansion": "5.1.4",
+        "**/nx/follow-redirects": "1.16.3",
+        "**/nx/smol-toml": "1.9.1",
+        "**/lerna/pacote": "21.5.3",
+        "**/@jest/reporters/glob": "14.0.9",
+        "**/jest-config/glob": "14.0.9",
+        "**/jest-runtime/glob": "14.0.9",
+        "**/rimraf/glob": "14.0.9",
+        "**/test-exclude/glob": "14.0.9"
+    }
 }
